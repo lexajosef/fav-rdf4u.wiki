@@ -6,7 +6,7 @@ Pro správné vykreslení grafu je třeba dodržovat formát souboru, který je 
 
 ```
 {
-  "subject": { "type": "uri" , "value": "http://test/c8da1717-bd4f-4c93" },`
+  "subject": { "type": "uri" , "value": "http://test/c8da1717-bd4f-4c93" },
   "predicate": { "type": "uri" , "value": "http://test/prop/realm" },
   "object": { "type": "literal" , "value": "1" },
   "vw": 20
