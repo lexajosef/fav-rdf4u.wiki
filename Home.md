@@ -4,3 +4,5 @@ Webová aplikace FAV RDF4U je rozšíření původní aplikace pro vykreslení g
 # Graf pomocí JSON souboru
 
 # Graf pomocí SPARQL dotazu
+
+# Získání literálů pro uzel grafu
