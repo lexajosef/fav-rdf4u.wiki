@@ -39,5 +39,4 @@ Slouží pro vypsání hodnot typu `literal` pro vybraný uzel. Obsahuje jedinou
 Slouží pro získání JSON souboru popř. pro zaslání SPARQL dotazu. Obsahuje hlavní funkci pro parsování objektu s trojicemi `parseResult()` a funkci s ajax requesty, která získává již zmíněná data `queryGraph()`. Je to tedy hlavní nadstavba původní aplikace.
 
 ## `slider.js`
-
-
+Zaručuje inicializaci posuvníku pro zobrazení trojic podle jejich váhy a interakci aplikace v případě změny jeho hodnot.
