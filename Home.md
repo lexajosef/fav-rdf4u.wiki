@@ -30,6 +30,14 @@ Pro přehlednost grafu se vykreslují pouze hrany mezi uzly objektů. Po dvojkli
 Původní aplikace obsahovala skripty přímo v html stránce, což je značně nepřehledné. Tento projekt je tak rozdělen do 4 javascriptových souborů, které jsou do html vloženy. Vzhledem k původní aplikaci však tyto skripty používají společné proměnné.
 
 ## `main.js`
-## `query.js`
-## `slider.js`
+Obsahuje všechny proměnné a funkce pro vykreslení grafu. Pro tuto aplikaci byly funkce upraveny pouze s ohledem na změnu formátu objektu, podle kterého se vykresluje graf. Jedinou novou funkcí je `showNodeLiteralData()`, která po dvojkliku na uzel získá data a zavolá jejich vykreslení pomocí následujícího souboru.
+
 ## `metadata.js`
+Slouží pro vypsání hodnot typu `literal` pro vybraný uzel. Obsahuje jedinou funkci, pomocí které se definuje formát výpisu dat.
+
+## `query.js`
+Slouží pro získání JSON souboru popř. pro zaslání SPARQL dotazu. Obsahuje hlavní funkci pro parsování objektu s trojicemi `parseResult()` a funkci s ajax requesty, která získává již zmíněná data `queryGraph()`. Je to tedy hlavní nadstavba původní aplikace.
+
+## `slider.js`
+
+
