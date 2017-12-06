@@ -22,3 +22,4 @@ Tato možnost se nachází na první kartě. Po vložení url si aplikace pomoc�
 Druhou možností pro vykreslení grafu je dotázání se na data skrze _Apache Jena Fuseki API_. Tato možnost je na druhé kartě a pro její učinění je nutné vyplnit dvě pole. Prvním je pole pro SPARQL dotaz a druhým adresa, kde běží SPARQL endpoint. Aplikace vykoná SPARQL dotaz, výsledný JSON objekt upraví do požadovaného formátu a vykreslí graf.
 
 # Získání literálů pro uzel grafu
+Pro přehlednost grafu se vykreslují pouze hrany mezi uzly objektů. Po dvojkliku na uzel se pak na třetí kartě zobrazí vlastnosti objektu resp. trojice, ve kterých je uzel obsažen a objekt v této trojice je typu `literal`. Tato volba jde v aplikaci zneaktivnit pomocí zaškrtávacího pole.
