@@ -9,7 +9,7 @@ Pro správné vykreslení grafu je třeba dodržovat formát souboru, který je 
   "predicate": { "type": "uri" , "value": "http://test/prop/realm" } ,
   "object": { "type": "literal" , "value": "1" },
   "vw": 20
-}
+}`
 
 Parametr `vw` určuje hodnotu resp. váhu trojice. Pokud je v aplikaci zaškrtnuta volba, že se na váhu nemá brát ohled, objekt ji nemusí obsahovat. Pro vlastnost `type` jsou podporovány hodnoty `uri` pro odkaz na objekt a `literal` pro textovou hodnotu.
 
