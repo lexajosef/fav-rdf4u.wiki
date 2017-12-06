@@ -16,8 +16,9 @@ Pro správné vykreslení grafu je třeba dodržovat formát souboru, který je 
 Parametr `vw` určuje hodnotu resp. váhu trojice. Pokud je v aplikaci zaškrtnuta volba, že se na váhu nemá brát ohled, objekt ji nemusí obsahovat. Pro vlastnost `type` jsou podporovány hodnoty `uri` pro odkaz na objekt a `literal` pro textovou hodnotu.
 
 # Graf pomocí JSON objektu
-Tato možnost se nachází v první kartě. Po vložení `url` si aplikace pomocí http requestu `GET` vyžádá objekt a ten vykreslí. Tento objekt musí mít přesný formát, jenž byl pospán výše.
+Tato možnost se nachází na první kartě. Po vložení url si aplikace pomocí http requestu `GET` vyžádá objekt a ten vykreslí. Tento objekt musí mít přesný formát, jenž byl pospán výše.
 
 # Graf pomocí SPARQL dotazu
+Druhou možností pro vykreslení grafu je dotázání se na data skrze _Apache Jena Fuseki API_. Tato možnost je na druhé kartě a pro její učinění je nutné vyplnit dvě pole. Prvním je pole pro SPARQL dotaz a druhým adresa, kde běží SPARQL endpoint. Aplikace vykoná SPARQL dotaz, výsledný JSON objekt upraví do požadovaného formátu a vykreslí graf.
 
 # Získání literálů pro uzel grafu
