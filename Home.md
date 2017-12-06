@@ -16,6 +16,7 @@ Pro správné vykreslení grafu je třeba dodržovat formát souboru, který je 
 Parametr `vw` určuje hodnotu resp. váhu trojice. Pokud je v aplikaci zaškrtnuta volba, že se na váhu nemá brát ohled, objekt ji nemusí obsahovat. Pro vlastnost `type` jsou podporovány hodnoty `uri` pro odkaz na objekt a `literal` pro textovou hodnotu.
 
 # Graf pomocí JSON objektu
+Tato možnost se nachází v první kartě. Po vložení `url` si aplikace pomocí http requestu `GET` vyžádá objekt a ten vykreslí. Tento objekt musí mít přesný formát, jenž byl pospán výše.
 
 # Graf pomocí SPARQL dotazu
 
