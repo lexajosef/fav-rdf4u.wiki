@@ -1,10 +1,10 @@
 # Popis aplikace
 
 ## Úvod
-Webová aplikace FAV RDF4U je rozšíření původní aplikace pro vykreslení grafu z rdf RDF4U (https://github.com/Rathachai/rdf4u). Je rozšířena o funkce pro získání JSON souborů pomocí http requestu, o dotazování se na Apache Jena Fuseki server pomocí SPARQL datazů, rozlišování typů objektu, výpis trojic s objektem typu "literal" mimo graf a úpravu posuvníku pro váhu trojic podle hodnot získaných z dat.
+Webová aplikace FAV RDF4U je rozšíření původní aplikace pro vykreslení grafu z rdf RDF4U (https://github.com/Rathachai/rdf4u). Je rozšířena o funkce pro získání JSON souborů pomocí http requestu, o dotazování se na Apache Jena Fuseki server pomocí SPARQL dotazů, rozlišování typů objektu, výpis trojic s objektem typu "literal" mimo graf a úpravu posuvníku pro váhu trojic podle hodnot získaných z dat.
 
 ## Formát objektů v JSON
-Pro správné vykreslení grafu je třeba dodržovat formát souboru, který je apliakce schopna číst. Hlavní objekt musí obsahovat pole objektů zvané `Triples`. Každý objekt pak musí mít následující podobu.
+Pro správné vykreslení grafu je třeba dodržovat formát souboru, který je aplikace schopna číst. Hlavní objekt musí obsahovat pole objektů zvané `Triples`. Každý objekt pak musí mít následující podobu.
 
 ```
 {
@@ -18,7 +18,7 @@ Pro správné vykreslení grafu je třeba dodržovat formát souboru, který je 
 Parametr `vw` určuje hodnotu resp. váhu trojice. Pokud je v aplikaci zaškrtnuta volba, že se na váhu nemá brát ohled, objekt ji nemusí obsahovat. Pro vlastnost `type` jsou podporovány hodnoty `uri` pro odkaz na objekt a `literal` pro textovou hodnotu.
 
 ## Graf pomocí JSON objektu
-Tato možnost se nachází na první kartě. Po vložení url si aplikace pomocí http requestu `GET` vyžádá objekt a ten vykreslí. Tento objekt musí mít přesný formát, jenž byl pospán výše.
+Tato možnost se nachází na první kartě. Po vložení url si aplikace pomocí http requestu `GET` vyžádá objekt a ten vykreslí. Tento objekt musí mít přesný formát, jenž byl popsán výše.
 
 ## Graf pomocí SPARQL dotazu
 Druhou možností pro vykreslení grafu je dotázání se na data skrze _Apache Jena Fuseki API_. Tato možnost je na druhé kartě a pro její učinění je nutné vyplnit dvě pole. Prvním je pole pro SPARQL dotaz a druhým adresa, kde běží SPARQL endpoint. Aplikace vykoná SPARQL dotaz, výsledný JSON objekt upraví do požadovaného formátu a vykreslí graf.
